@@ -1,0 +1,98 @@
+WEBVTT
+
+1
+00:00:03.304 --> 00:00:08.256
+Vamos con la clave. Antes de tocar nada, trátala como una tarjeta de crédito. Nunca
+
+2
+00:00:08.286 --> 00:00:11.558
+en un correo, en un chat ni en un documento compartido.
+
+3
+00:00:11.969 --> 00:00:14.274
+Con tope de gasto y sin recarga automática.
+
+4
+00:00:14.686 --> 00:00:19.995
+Una por persona o por departamento. Si una se filtra, se anula, y los demás siguen
+
+5
+00:00:20.025 --> 00:00:20.711
+trabajando.
+
+6
+00:00:21.123 --> 00:00:24.861
+Y si alguien la ha visto, se anula y se crea otra. Es gratis.
+
+7
+00:00:25.273 --> 00:00:30.171
+Lo normal es que te la dé tu empresa. Si te toca crearla a ti, estos son los pasos
+
+8
+00:00:30.201 --> 00:00:30.832
+con OpenAI.
+
+9
+00:00:31.245 --> 00:00:36.252
+Entra en platform punto openai punto com. Es la plataforma de desarrollo, no
+
+10
+00:00:36.282 --> 00:00:36.783
+ChatGPT.
+
+11
+00:00:37.196 --> 00:00:41.770
+En la sección de facturación, añade un saldo pequeño y deja apagada la recarga
+
+12
+00:00:41.800 --> 00:00:42.419
+automática.
+
+13
+00:00:42.832 --> 00:00:46.488
+En los límites, un presupuesto mensual bajo, con aviso.
+
+14
+00:00:46.899 --> 00:00:51.772
+Y crea una clave con nombre. Se muestra una sola vez, así que cópiala y guárdala en
+
+15
+00:00:51.802 --> 00:00:53.249
+el gestor de contraseñas.
+
+16
+00:00:53.661 --> 00:00:58.383
+¿Aún no tenéis clave? Hay un plan B gratuito con Gemini. Pero en ese nivel Google
+
+17
+00:00:58.413 --> 00:01:03.076
+puede usar lo que envías, y pueden leerlo personas. Úsalo solo con los ejemplos.
+
+18
+00:01:05.571 --> 00:01:10.377
+Ahora la ponemos. Abro MatrIA y pulso el botón «IA», arriba a la derecha.
+
+19
+00:01:10.789 --> 00:01:13.807
+Elijo el proveedor. En mi caso, OpenAI.
+
+20
+00:01:14.220 --> 00:01:19.256
+Pego la clave aquí. Esta es inventada, claro. Cuidado con los espacios al principio
+
+21
+00:01:19.286 --> 00:01:21.331
+o al final: es el fallo más común.
+
+22
+00:01:21.743 --> 00:01:26.267
+Con este botón se cargan los modelos que permite tu clave. Elige uno económico.
+
+23
+00:01:26.679 --> 00:01:31.646
+La clave se queda en este navegador, y sirve para todas las aplicaciones del curso.
+
+24
+00:01:31.676 --> 00:01:34.537
+En un ordenador compartido, bórrala al terminar.
+

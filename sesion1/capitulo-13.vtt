@@ -1,0 +1,86 @@
+WEBVTT
+
+1
+00:00:03.304 --> 00:00:08.361
+Hemos hablado mucho de comprobar. Vamos a ver una aplicación que lo hace. Esta es
+
+2
+00:00:08.391 --> 00:00:12.255
+MatrIA, y se abre desde el portal, ya en el perfil de empresa.
+
+3
+00:00:12.666 --> 00:00:17.010
+Todas las aplicaciones del curso tienen esta misma portada. Aquí explican cómo
+
+4
+00:00:17.040 --> 00:00:19.030
+trabajan y qué sale de tu ordenador.
+
+5
+00:00:19.442 --> 00:00:24.672
+Y todas tienen un botón, «Ver un ejemplo», que funciona sin clave. Es la mejor forma
+
+6
+00:00:24.702 --> 00:00:25.549
+de conocerlas.
+
+7
+00:00:25.959 --> 00:00:30.242
+El ejemplo es la oferta de un proveedor ficticio, que vende cajas para envíos.
+
+8
+00:00:30.654 --> 00:00:35.102
+La IA ha puntuado la oferta en seis criterios. Hasta aquí, lo que haría cualquier
+
+9
+00:00:35.132 --> 00:00:35.378
+chat.
+
+10
+00:00:35.791 --> 00:00:40.248
+La diferencia está en la línea verde. Debajo de cada nota hay una frase literal de
+
+11
+00:00:40.278 --> 00:00:44.078
+la oferta, y el código la ha buscado en el documento, letra por letra.
+
+12
+00:00:44.490 --> 00:00:48.931
+Mira el último criterio, los riesgos. La IA había puesto un cinco. Pero no había
+
+13
+00:00:48.961 --> 00:00:53.011
+ninguna frase que lo apoyara, así que el código no lo cuenta en la media.
+
+14
+00:00:53.422 --> 00:00:57.392
+Y te deja una pregunta útil para el proveedor: qué pasa si llegáis tarde.
+
+15
+00:00:57.802 --> 00:01:02.822
+Más abajo se ve cómo se ha hecho. Una IA redacta, otra critica y una tercera decide
+
+16
+00:01:02.852 --> 00:01:04.222
+qué críticas se quedan.
+
+17
+00:01:04.634 --> 00:01:09.598
+Aquí el que critica dice que la nota de riesgos no tiene respaldo, y se acepta. Otra
+
+18
+00:01:09.628 --> 00:01:12.215
+crítica se rechaza, y queda escrito por qué.
+
+19
+00:01:12.627 --> 00:01:16.980
+Y al final estás tú. Aceptas, descartas o escribes qué corregirías.
+
+20
+00:01:17.392 --> 00:01:22.335
+Este es el lema del curso: la IA propone, el código comprueba y tú decides. En la
+
+21
+00:01:22.365 --> 00:01:26.203
+sesión dos usaremos MatrIA con una bandeja de correo de verdad.
+
