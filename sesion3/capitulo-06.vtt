@@ -1,0 +1,90 @@
+WEBVTT
+
+1
+00:00:03.305 --> 00:00:08.291
+Vamos a revisar ese diagnóstico. Diez de diez factores citan un dato mío. El código
+
+2
+00:00:08.321 --> 00:00:09.318
+lo ha comprobado.
+
+3
+00:00:09.730 --> 00:00:14.218
+Cada factor trae su etiqueta de dato verificado, la frase y el razonamiento.
+
+4
+00:00:14.629 --> 00:00:19.482
+Los que no la llevan son suposiciones. No se tiran, pero no pueden sostener una
+
+5
+00:00:19.512 --> 00:00:20.038
+decisión.
+
+6
+00:00:20.451 --> 00:00:24.515
+Arriba hay un aviso del código: algún factor está clasificado al revés.
+
+7
+00:00:24.927 --> 00:00:28.433
+Es este. La IA dice que la tienda en línea favorece salir fuera.
+
+8
+00:00:28.845 --> 00:00:33.757
+Y en las barras, a esa misma dimensión le pone un menos uno. Es decir, que frena.
+
+9
+00:00:34.168 --> 00:00:38.890
+¿Qué es verdad? Pues las dos cosas. Tener tienda ayuda; que solo traiga el once por
+
+10
+00:00:38.920 --> 00:00:41.408
+ciento de los pedidos y esté en español, no.
+
+11
+00:00:41.823 --> 00:00:46.554
+La IA no ha sabido decirlo, y el código ha detectado que no cuadraba. Resolverlo te
+
+12
+00:00:46.584 --> 00:00:47.128
+toca a ti.
+
+13
+00:00:47.539 --> 00:00:51.650
+Y al final, las preguntas. Para mí es lo mejor de esta aplicación.
+
+14
+00:00:52.062 --> 00:00:56.722
+La primera es la del hueco que dejé: ¿cuánto se puede crecer todavía en España? No
+
+15
+00:00:56.752 --> 00:00:58.609
+lo ha supuesto, lo ha preguntado.
+
+16
+00:00:59.020 --> 00:01:04.174
+Y otra muy buena: ¿qué ha dejado el distribuidor de Faro desde 2024? ¿Repite
+
+17
+00:01:04.204 --> 00:01:04.720
+pedidos?
+
+18
+00:01:05.131 --> 00:01:09.480
+Esa tiene respuesta en la propia empresa. El año pasado compró cuarenta
+
+19
+00:01:09.510 --> 00:01:14.477
+programadores, y para primavera pide sesenta. Eso es una señal, y no estaba en la
+
+20
+00:01:14.507 --> 00:01:14.847
+ficha.
+
+21
+00:01:15.259 --> 00:01:20.249
+Copia esas preguntas y repártelas en la próxima reunión. Con las respuestas, vuelve
+
+22
+00:01:20.279 --> 00:01:21.640
+a pedir el diagnóstico.
+
