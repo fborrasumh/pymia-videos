@@ -1,0 +1,102 @@
+WEBVTT
+
+1
+00:00:03.304 --> 00:00:08.583
+Ya tienes una aplicación que funciona. Falta lo difícil: que se use, y que se use
+
+2
+00:00:08.613 --> 00:00:08.911
+bien.
+
+3
+00:00:09.323 --> 00:00:14.011
+Las dos primeras semanas, por duplicado. Haces el proceso a mano y con la
+
+4
+00:00:14.041 --> 00:00:15.497
+aplicación, y comparas.
+
+5
+00:00:15.909 --> 00:00:20.897
+Da pereza, lo sé. Pero es la única prueba con datos de verdad, y solo se hace una
+
+6
+00:00:20.927 --> 00:00:21.145
+vez.
+
+7
+00:00:21.557 --> 00:00:26.264
+Si algo no coincide, ya sabes: un caso nuevo, una regla corregida.
+
+8
+00:00:26.676 --> 00:00:31.092
+Después, se la pasas al equipo, con una nota de uso y con el nombre de quien la
+
+9
+00:00:31.122 --> 00:00:31.598
+mantiene.
+
+10
+00:00:32.009 --> 00:00:36.825
+Y cada seis meses, una revisión. ¿Sigue siendo el cinco? ¿Sigue siendo el treinta?
+
+11
+00:00:36.855 --> 00:00:40.252
+La aplicación no se entera de que ha cambiado un impuesto.
+
+12
+00:00:40.665 --> 00:00:43.539
+¿Qué pone esa nota? Cinco líneas, no más.
+
+13
+00:00:43.951 --> 00:00:45.954
+Para qué sirve, y cuándo se usa.
+
+14
+00:00:46.365 --> 00:00:49.146
+Qué ficheros necesita, y de dónde se sacan.
+
+15
+00:00:49.558 --> 00:00:53.994
+Qué hay que mirar antes de fiarse del resultado. Aquí, los avisos de arriba y las
+
+16
+00:00:54.024 --> 00:00:55.427
+filas marcadas para Elena.
+
+17
+00:00:55.838 --> 00:01:00.504
+Lo que no hace. Esta no cambia los precios en tu programa de facturación: te dice
+
+18
+00:01:00.534 --> 00:01:01.374
+cuáles cambiar.
+
+19
+00:01:01.786 --> 00:01:03.562
+Y a quién avisar si algo no cuadra.
+
+20
+00:01:03.974 --> 00:01:08.569
+Una última cosa. La aplicación marca lo que sube más de un cinco por ciento. No
+
+21
+00:01:08.599 --> 00:01:10.208
+decide qué se hace con ello.
+
+22
+00:01:10.620 --> 00:01:15.201
+Eso sigue siendo trabajo de Elena, que conoce a los clientes. La diferencia es que
+
+23
+00:01:15.231 --> 00:01:18.294
+ahora le llegan dos líneas que mirar, y no ochocientas.
+
+24
+00:01:18.707 --> 00:01:22.630
+Para eso queremos la herramienta. Para que la persona dedique el tiempo a lo que
+
+25
+00:01:22.660 --> 00:01:23.717
+solo puede hacer ella.
+

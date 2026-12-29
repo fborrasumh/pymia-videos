@@ -1,0 +1,82 @@
+WEBVTT
+
+1
+00:00:03.300 --> 00:00:08.243
+Ahora hay que intentar romperla. Mejor tú hoy que un cliente en marzo. Primero, sin
+
+2
+00:00:08.273 --> 00:00:10.580
+datos: pulso «Ejecutar» con todo vacío.
+
+3
+00:00:10.990 --> 00:00:14.112
+No se rompe. Avisa de que las tablas están vacías.
+
+4
+00:00:14.523 --> 00:00:19.032
+Segundo ataque. Cargo las tablas, y en el coste del gotero escribo letras.
+
+5
+00:00:20.095 --> 00:00:22.378
+Pongo el tope y el margen, y ejecuto.
+
+6
+00:00:24.381 --> 00:00:27.261
+Bien. Se salta esa fila, y me lo dice.
+
+7
+00:00:27.671 --> 00:00:32.073
+Tercero. ¿Y si a alguien se le olvida el margen? Lo borro, y ejecuto.
+
+8
+00:00:32.483 --> 00:00:39.208
+Mira los precios nuevos. La tubería cuesta 35,20, y propone venderla a 35,20. A
+
+9
+00:00:39.238 --> 00:00:40.575
+precio de coste.
+
+10
+00:00:40.990 --> 00:00:45.584
+Avisa de la fila de antes, pero del margen, ni una palabra. Ha entendido que el
+
+11
+00:00:45.614 --> 00:00:47.398
+margen vacío es un margen cero.
+
+12
+00:00:47.807 --> 00:00:53.051
+Además, es fácil que pase: en la casilla se ve un treinta en gris. Parece relleno, y
+
+13
+00:00:53.081 --> 00:00:54.181
+es solo una pista.
+
+14
+00:00:54.593 --> 00:00:59.214
+Este fallo no lo he preparado. Es lo que os decía del programa: la IA escribió «usa
+
+15
+00:00:59.244 --> 00:01:02.128
+cero si está vacío», y no lo contó en ninguna parte.
+
+16
+00:01:02.539 --> 00:01:06.928
+Y había pasado los tres casos. ¿Por qué? Porque ninguno preguntaba por eso.
+
+17
+00:01:07.940 --> 00:01:11.669
+Pasar las pruebas no quiere decir que no haya errores. Quiere decir que no hay
+
+18
+00:01:11.699 --> 00:01:13.404
+ninguno de los que se te ocurrieron.
+
+19
+00:01:13.815 --> 00:01:18.614
+Por eso conviene que la rompa otra persona. Dale tu aplicación a alguien, sin
+
+20
+00:01:18.644 --> 00:01:20.684
+explicarle nada, y mira qué toca.
+

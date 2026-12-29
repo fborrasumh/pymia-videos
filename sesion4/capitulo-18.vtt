@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:03.304 --> 00:00:07.727
+La primera cuesta. La segunda va mucho más deprisa. Vamos a hacer otra con un
+
+2
+00:00:07.757 --> 00:00:11.313
+encargo de los que trae la aplicación: el pedido al proveedor.
+
+3
+00:00:11.723 --> 00:00:16.186
+Es un trabajo de Samir. Mira qué artículos están por debajo del mínimo, calcula
+
+4
+00:00:16.216 --> 00:00:19.200
+cuánto falta y prepara un pedido para cada proveedor.
+
+5
+00:00:19.611 --> 00:00:24.636
+Una sola tabla: artículo, proveedor, lo que hay, el mínimo y a cuánto queremos
+
+6
+00:00:24.666 --> 00:00:25.090
+llegar.
+
+7
+00:00:25.506 --> 00:00:26.452
+Pido las reglas.
+
+8
+00:00:27.003 --> 00:00:27.815
+Y confirmo.
+
+9
+00:00:30.125 --> 00:00:35.272
+Seis reglas. La primera: se pide solo si hay menos del mínimo. Si hay justo el
+
+10
+00:00:35.302 --> 00:00:38.524
+mínimo, no. ¿Es lo que haría Samir? Pregúntaselo.
+
+11
+00:00:38.935 --> 00:00:43.602
+En las suposiciones dice que las filas mal escritas se descartan sin avisar en los
+
+12
+00:00:43.632 --> 00:00:46.237
+documentos. Ya sabemos lo que pensamos de eso.
+
+13
+00:00:46.649 --> 00:00:53.693
+Hago una cuenta: hay 40 cajas, el mínimo es 100 y el objetivo 300. Faltan 260. Y en
+
+14
+00:00:53.723 --> 00:00:55.739
+el primer caso pone 260.
+
+15
+00:00:56.149 --> 00:00:57.084
+Pido el programa.
+
+16
+00:00:59.170 --> 00:01:03.130
+Tres de tres, y esta vez a la primera. Dos llamadas a la IA en total.
+
+17
+00:01:03.541 --> 00:01:07.000
+Y sí que avisa: «fila cinco, se omitió». Bien.
+
+18
+00:01:07.412 --> 00:01:12.915
+¿Ya se la doy a Samir? Espera. Las pruebas pasan, las reglas se entienden, y aun así
+
+19
+00:01:12.945 --> 00:01:15.747
+falta algo importante. Piénsalo un momento.
+
+20
+00:01:16.159 --> 00:01:20.943
+¿Qué ocurre con lo que ya está pedido y no ha llegado? Si Samir la usa el lunes y
+
+21
+00:01:20.973 --> 00:01:24.153
+otra vez el miércoles, pedirá las 260 cajas dos veces.
+
+22
+00:01:24.564 --> 00:01:29.647
+La IA no podía saberlo, porque nadie se lo había contado. Hace falta otra columna:
+
+23
+00:01:29.677 --> 00:01:31.830
+«pendiente de recibir». Y restarla.
+
+24
+00:01:32.240 --> 00:01:36.448
+Eso no sale en ninguna prueba ni en ningún aviso. Lo sabe quien lleva años en el
+
+25
+00:01:36.478 --> 00:01:36.872
+almacén.
+
+26
+00:01:37.282 --> 00:01:41.752
+Por eso estas aplicaciones las tiene que hacer quien conoce el trabajo. No porque
+
+27
+00:01:41.782 --> 00:01:44.696
+sepa de ordenadores. Porque sabe qué puede salir mal.
+

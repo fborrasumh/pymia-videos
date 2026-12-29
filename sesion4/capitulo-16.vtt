@@ -1,0 +1,82 @@
+WEBVTT
+
+1
+00:00:03.304 --> 00:00:07.855
+¿Cómo se arregla? No le digo a la IA «arregla el margen». Vuelvo a la ficha, y
+
+2
+00:00:07.885 --> 00:00:09.558
+escribo la regla que faltaba.
+
+3
+00:00:09.970 --> 00:00:14.849
+Si el tope o el margen están vacíos, no se calcula nada, y la aplicación avisa de
+
+4
+00:00:14.879 --> 00:00:15.758
+qué dato falta.
+
+5
+00:00:16.169 --> 00:00:20.307
+Prefiero que no haga nada a que haga algo mal. En una herramienta de trabajo,
+
+6
+00:00:20.337 --> 00:00:21.877
+callarse es peor que pararse.
+
+7
+00:00:22.289 --> 00:00:27.340
+Y ahora, el caso. Duplico el primero y le cambio el nombre: «Margen sin rellenar».
+
+8
+00:00:27.751 --> 00:00:29.690
+En la entrada, borro el margen.
+
+9
+00:00:30.100 --> 00:00:34.118
+Y en lo que tiene que salir, dejo las tres tablas solo con las cabeceras.
+
+10
+00:00:35.296 --> 00:00:40.158
+Cada fallo que encuentres, un caso nuevo. Así ese error no vuelve, aunque dentro de
+
+11
+00:00:40.188 --> 00:00:41.631
+un año cambies otra cosa.
+
+12
+00:00:42.044 --> 00:00:43.525
+Pido que la escriba otra vez.
+
+13
+00:00:43.937 --> 00:00:44.571
+Confirmo.
+
+14
+00:00:47.885 --> 00:00:48.810
+Cuatro de cuatro.
+
+15
+00:00:49.220 --> 00:00:53.960
+Y en el caso nuevo, el aviso: «No se calcula nada: falta un valor numérico válido
+
+16
+00:00:53.990 --> 00:00:55.432
+para el margen de venta».
+
+17
+00:00:55.842 --> 00:01:00.013
+Los otros tres siguen pasando. Eso también lo comprueban las pruebas: que al
+
+18
+00:01:00.043 --> 00:01:02.389
+arreglar una cosa no se ha estropeado otra.
+
+19
+00:01:02.800 --> 00:01:07.173
+Descargo la versión nueva, con su fecha, y borro la anterior de la carpeta
+
+20
+00:01:07.203 --> 00:01:07.828
+compartida.
+

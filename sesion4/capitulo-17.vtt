@@ -1,0 +1,74 @@
+WEBVTT
+
+1
+00:00:03.302 --> 00:00:08.443
+Esta es la versión nueva. Repito el ataque: cargo las dos tablas, pongo el tope, y
+
+2
+00:00:08.473 --> 00:00:09.768
+me olvido del margen.
+
+3
+00:00:10.182 --> 00:00:10.843
+Ejecuto.
+
+4
+00:00:11.942 --> 00:00:15.157
+Ahora sí. No calcula nada, y me dice qué falta.
+
+5
+00:00:15.568 --> 00:00:17.826
+Pongo el margen, y vuelve a salir todo.
+
+6
+00:00:18.911 --> 00:00:23.886
+Ya que estoy, pruebo la regla de las repetidas, que no está en ningún caso. Copio la
+
+7
+00:00:23.916 --> 00:00:25.912
+línea del gotero, con otro precio.
+
+8
+00:00:26.322 --> 00:00:29.607
+Ejecuto. Usa la primera, y avisa de la segunda.
+
+9
+00:00:30.018 --> 00:00:35.059
+Funciona. Aun así, ese caso debería estar en la ficha. Si una regla no tiene su
+
+10
+00:00:35.089 --> 00:00:38.398
+prueba, confías en que siga funcionando, y nada más.
+
+11
+00:00:38.809 --> 00:00:43.511
+Hagamos cuentas. ¿Cuánto tiempo tienes que reservar? Son cifras orientativas.
+
+12
+00:00:43.924 --> 00:00:48.261
+Contar el proceso, corregir reglas y calcular a mano: cuenta con una hora.
+
+13
+00:00:48.671 --> 00:00:54.177
+La IA, unos minutos, repartidos en tres peticiones y algún reintento. Con el modelo
+
+14
+00:00:54.207 --> 00:00:55.845
+económico, unos céntimos.
+
+15
+00:00:56.256 --> 00:01:01.150
+Fíjate en la proporción. Casi todo el tiempo se va en pensar en el trabajo. Escribir
+
+16
+00:01:01.180 --> 00:01:02.733
+el programa es lo de menos.
+
+17
+00:01:03.144 --> 00:01:07.953
+Si Toni tardaba dos horas en revisar una tarifa, y recibe una al mes, está pagada a
+
+18
+00:01:07.983 --> 00:01:08.594
+la primera.
+
