@@ -1,0 +1,74 @@
+WEBVTT
+
+1
+00:00:03.305 --> 00:00:07.793
+Vamos regla por regla. En la tercera hay algo que no está mal, y que no es lo que
+
+2
+00:00:07.823 --> 00:00:08.239
+hacemos.
+
+3
+00:00:08.657 --> 00:00:13.129
+Dice que el precio de venta nuevo se calcula con el coste nuevo. ¿Y si el coste
+
+4
+00:00:13.159 --> 00:00:15.750
+baja? Entonces bajaría también nuestro precio.
+
+5
+00:00:16.161 --> 00:00:21.059
+¿Queremos eso? Le pregunto a Elena, y me dice que no: si el proveedor baja, se
+
+6
+00:00:21.089 --> 00:00:23.145
+mantiene el precio, y ya se verá.
+
+7
+00:00:23.556 --> 00:00:28.187
+Lo escribo en la regla. Si el coste baja, el precio nuevo es el que ya tenemos.
+
+8
+00:00:28.599 --> 00:00:33.464
+Fíjate en lo que acaba de pasar. No era una duda de informática. Era una decisión de
+
+9
+00:00:33.494 --> 00:00:35.970
+la empresa, y nadie la había escrito nunca.
+
+10
+00:00:36.381 --> 00:00:41.778
+La sexta. Las filas con el coste vacío o ilegible «se descartan». ¿Y me lo dice? No
+
+11
+00:00:41.808 --> 00:00:42.301
+lo pone.
+
+12
+00:00:42.711 --> 00:00:47.843
+Una aplicación que se salta filas sin avisar es peligrosa. Lo cambio: se descartan,
+
+13
+00:00:47.873 --> 00:00:50.455
+y avisa de cada una con su número de fila.
+
+14
+00:00:50.865 --> 00:00:55.812
+Y las repetidas. Añado una regla al final: se usa la primera, y se avisa.
+
+15
+00:00:56.223 --> 00:01:00.855
+Han quedado ocho. Léelas en voz alta con quien haga este trabajo. Si en alguna os
+
+16
+00:01:00.885 --> 00:01:03.503
+miráis y decís «depende», ahí falta una frase.
+
+17
+00:01:03.915 --> 00:01:08.708
+Dedícale más tiempo que a cualquier otra cosa. Lo que no decidas aquí, lo decidirá
+
+18
+00:01:08.738 --> 00:01:11.590
+la IA por su cuenta. Y lo decidirá sin decírtelo.
+

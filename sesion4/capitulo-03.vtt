@@ -1,0 +1,74 @@
+WEBVTT
+
+1
+00:00:03.305 --> 00:00:09.253
+Esta es ProcesIA, la aplicación que hace aplicaciones. Antes de crear nada, miramos
+
+2
+00:00:09.283 --> 00:00:12.279
+el ejemplo. No gasta, y no necesita clave.
+
+3
+00:00:12.690 --> 00:00:17.154
+Es el proceso de Lucía: cada semana busca las facturas vencidas y escribe un
+
+4
+00:00:17.184 --> 00:00:20.051
+recordatorio a cada cliente. Le quita una mañana.
+
+5
+00:00:20.463 --> 00:00:23.644
+Aquí ya está terminado. «Dos de dos casos superados».
+
+6
+00:00:24.056 --> 00:00:28.735
+Esas pruebas se acaban de ejecutar de verdad, en tu navegador. No es un dibujo.
+
+7
+00:00:29.147 --> 00:00:33.640
+Voy un paso atrás, a la ficha. Aquí se ve de qué está hecha una aplicación.
+
+8
+00:00:34.052 --> 00:00:38.882
+Siete reglas, en frases normales. «El vencimiento es la fecha de la factura más los
+
+9
+00:00:38.912 --> 00:00:42.220
+días de pago». Esto lo entiende cualquiera de la oficina.
+
+10
+00:00:42.631 --> 00:00:47.365
+Debajo, lo que la IA ha tenido que suponer: que los días son naturales. Si en tu
+
+11
+00:00:47.395 --> 00:00:50.283
+empresa son laborables, aquí lo ves y lo cambias.
+
+12
+00:00:50.694 --> 00:00:55.771
+Y los casos de prueba. A la izquierda, lo que entra. A la derecha, lo que tiene que
+
+13
+00:00:55.801 --> 00:00:56.140
+salir.
+
+14
+00:00:56.555 --> 00:01:01.470
+Mira el segundo: una fecha con interrogantes, un «Sí» en mayúscula, un importe con
+
+15
+00:01:01.500 --> 00:01:04.787
+punto. Son las cosas que pasan en las tablas de verdad.
+
+16
+00:01:06.858 --> 00:01:11.970
+Quédate con el reparto. Las reglas y los casos son tuyos. El programa lo escribe la
+
+17
+00:01:12.000 --> 00:01:15.502
+IA. Y el que examina es el código, que no opina: compara.
+
+18
+00:01:15.914 --> 00:01:17.447
+Ahora hacemos una desde cero.
+

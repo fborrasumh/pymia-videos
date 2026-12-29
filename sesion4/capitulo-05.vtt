@@ -1,0 +1,82 @@
+WEBVTT
+
+1
+00:00:03.305 --> 00:00:07.357
+Además de la descripción, la IA necesita ver la forma de tus tablas.
+
+2
+00:00:07.769 --> 00:00:10.007
+La primera fila, con las cabeceras.
+
+3
+00:00:10.417 --> 00:00:15.547
+Y unas pocas filas. Con seis basta, porque no va a mirar más. Mejor si alguna trae
+
+4
+00:00:15.577 --> 00:00:16.176
+algo raro.
+
+5
+00:00:16.588 --> 00:00:20.696
+Los nombres de las columnas tienen que ser los mismos que usarás después. Si hoy
+
+6
+00:00:20.726 --> 00:00:24.887
+pones «Coste» y el mes que viene el fichero dice «Precio neto», no lo encontrará.
+
+7
+00:00:25.299 --> 00:00:28.421
+Esas filas sí salen hacia la IA. Así que invéntalas.
+
+8
+00:00:28.832 --> 00:00:33.889
+Misma forma, otros datos. En vez del cliente de verdad, «Cliente A». En vez de su
+
+9
+00:00:33.919 --> 00:00:35.334
+importe, otro parecido.
+
+10
+00:00:35.746 --> 00:00:39.900
+Aquí no pierdes nada por inventar. La IA no necesita saber a quién le vendes:
+
+11
+00:00:39.930 --> 00:00:42.944
+necesita saber que hay una columna que se llama Cliente.
+
+12
+00:00:43.355 --> 00:00:48.062
+Los datos de verdad los usarás luego, con la aplicación ya descargada. Ahí no sale
+
+13
+00:00:48.092 --> 00:00:49.275
+nada de tu ordenador.
+
+14
+00:00:49.686 --> 00:00:52.212
+¿Qué filas conviene inventar? Cuatro tipos.
+
+15
+00:00:52.624 --> 00:00:55.189
+Dos normales, para que se vea lo de siempre.
+
+16
+00:00:55.601 --> 00:01:00.569
+Una justo en el límite. Si el tope es el cinco, una que suba exactamente un cinco.
+
+17
+00:01:00.980 --> 00:01:03.105
+Una que solo esté en una de las dos tablas.
+
+18
+00:01:03.516 --> 00:01:08.687
+Y una mal escrita: sin precio, o con un espacio de más. En los datos de verdad las
+
+19
+00:01:08.717 --> 00:01:10.018
+habrá, te lo aseguro.
+
+20
+00:01:10.428 --> 00:01:14.920
+Las dos tarifas de nuestro material están hechas así. Vamos a la aplicación.
+
