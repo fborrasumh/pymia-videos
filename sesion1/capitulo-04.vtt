@@ -1,0 +1,94 @@
+WEBVTT
+
+1
+00:00:03.304 --> 00:00:06.821
+Hay dos formas de pagar la IA, y confunden a casi todo el mundo.
+
+2
+00:00:07.233 --> 00:00:12.031
+La primera es la suscripción: unos veinte euros al mes por persona, para usar el
+
+3
+00:00:12.061 --> 00:00:17.041
+chat. Es cómoda para conversar, pero cada tarea se hace a mano, copiando y pegando.
+
+4
+00:00:17.453 --> 00:00:22.038
+La segunda es la clave de API. Se paga solo por el texto que se procesa, y permite
+
+5
+00:00:22.068 --> 00:00:25.415
+que una aplicación haga el trabajo por pasos y lo compruebe.
+
+6
+00:00:25.827 --> 00:00:31.181
+Son productos distintos, con facturas distintas. Tener ChatGPT de pago no te da una
+
+7
+00:00:31.211 --> 00:00:32.867
+clave de API, ni al revés.
+
+8
+00:00:33.279 --> 00:00:37.476
+Una API es la puerta por la que un programa habla con el modelo, sin pasar por la
+
+9
+00:00:37.506 --> 00:00:38.154
+web del chat.
+
+10
+00:00:38.565 --> 00:00:42.314
+La aplicación se abre en tu navegador, y la clave se guarda solo ahí.
+
+11
+00:00:42.726 --> 00:00:47.259
+Cuando pides algo, la petición va directamente al proveedor, que cobra a la cuenta
+
+12
+00:00:47.289 --> 00:00:48.038
+de la empresa.
+
+13
+00:00:48.449 --> 00:00:52.669
+La respuesta vuelve a la aplicación, que comprueba citas y cifras antes de
+
+14
+00:00:52.699 --> 00:00:53.358
+enseñártela.
+
+15
+00:00:53.769 --> 00:00:58.077
+No hay ningún servidor del curso en medio. Yo no veo tus documentos ni tu clave.
+
+16
+00:00:58.489 --> 00:01:02.075
+En esta escala, las aplicaciones del curso están en el centro.
+
+17
+00:01:02.485 --> 00:01:08.221
+En un chat, tú copias, pegas y compruebas. En la aplicación, los pasos son fijos y
+
+18
+00:01:08.251 --> 00:01:10.471
+las comprobaciones, automáticas.
+
+19
+00:01:10.886 --> 00:01:15.615
+Un agente va más allá: decide él los pasos y usa herramientas. Eso da mucha potencia
+
+20
+00:01:15.645 --> 00:01:20.317
+y pide mucho más control. Antes de que algo así toque tu correo o tu banco, hay que
+
+21
+00:01:20.347 --> 00:01:21.960
+decidir qué puede hacer solo.
+
+22
+00:01:22.371 --> 00:01:27.671
+Para empezar, el punto medio es el mejor sitio: la IA propone, el código comprueba y
+
+23
+00:01:27.701 --> 00:01:28.369
+tú decides.
+

@@ -1,0 +1,348 @@
+{
+ "sesiones": [
+  {
+   "t": "Pretemporada",
+   "c": [
+    {
+     "t": "El curso y lo que te vas a llevar",
+     "d": 84
+    },
+    {
+     "t": "Cómo funciona un modelo de lenguaje",
+     "d": 90
+    },
+    {
+     "t": "El encargo bien hecho",
+     "d": 94
+    },
+    {
+     "t": "Suscripción, API y la clave de tu empresa",
+     "d": 90
+    },
+    {
+     "t": "Tokens y precios",
+     "d": 82
+    },
+    {
+     "t": "Cuánto cuesta una tarea de oficina",
+     "d": 78
+    },
+    {
+     "t": "Cuánto texto cabe y qué ajusta la app",
+     "d": 91
+    },
+    {
+     "t": "Qué hace bien hoy y dónde falla",
+     "d": 90
+    },
+    {
+     "t": "Comprobar una respuesta en cinco minutos",
+     "d": 88
+    },
+    {
+     "t": "La IA en la empresa: uso, riesgo y obligación",
+     "d": 90
+    },
+    {
+     "t": "Qué datos pueden salir y cuáles no",
+     "d": 93
+    },
+    {
+     "t": "Lo que viene, sin adornos",
+     "d": 81
+    },
+    {
+     "t": "La IA propone, el código comprueba: MatrIA",
+     "d": 88
+    },
+    {
+     "t": "Las ocho apps del curso, en dos minutos",
+     "d": 91
+    },
+    {
+     "t": "Lo que tienen en común todas las apps",
+     "d": 86
+    },
+    {
+     "t": "La clave: crearla, protegerla y ponerla",
+     "d": 96
+    },
+    {
+     "t": "El primer envío: qué sale de tu ordenador",
+     "d": 76
+    },
+    {
+     "t": "Si algo se atasca",
+     "d": 93
+    },
+    {
+     "t": "Tu lista de procesos",
+     "d": 65
+    },
+    {
+     "t": "Por qué proceso empezar",
+     "d": 102
+    }
+   ]
+  },
+  {
+   "t": "El juego de equipo",
+   "c": [
+    {
+     "t": "Tres trabajos de cada semana",
+     "d": 79
+    },
+    {
+     "t": "Lo que se acuerda y no se escribe, se pierde",
+     "d": 82
+    },
+    {
+     "t": "ActaAI: lo que ya sabes tú",
+     "d": 76
+    },
+    {
+     "t": "ActaAI: de las notas al acta",
+     "d": 80
+    },
+    {
+     "t": "El acta, con lupa",
+     "d": 87
+    },
+    {
+     "t": "Corregir el acta y repartir las tareas",
+     "d": 87
+    },
+    {
+     "t": "El manual de la casa",
+     "d": 83
+    },
+    {
+     "t": "LibretIA: crear el cuaderno",
+     "d": 89
+    },
+    {
+     "t": "LibretIA: preguntar y comprobar la cita",
+     "d": 77
+    },
+    {
+     "t": "LibretIA: lo que tus documentos no dicen",
+     "d": 110
+    },
+    {
+     "t": "Dos documentos que se contradicen",
+     "d": 98
+    },
+    {
+     "t": "De los documentos a las preguntas frecuentes",
+     "d": 83
+    },
+    {
+     "t": "Tu propia instrucción: una guía de acogida",
+     "d": 94
+    },
+    {
+     "t": "MatrIA: tres revisores para tu bandeja",
+     "d": 99
+    },
+    {
+     "t": "MatrIA: la bandeja del lunes",
+     "d": 78
+    },
+    {
+     "t": "Revisar el orden y cazar la cita falsa",
+     "d": 102
+    },
+    {
+     "t": "MatrIA: responder al más urgente",
+     "d": 89
+    },
+    {
+     "t": "MatrIA: corregirla y enseñarle un criterio",
+     "d": 90
+    },
+    {
+     "t": "MatrIA: valorar la oferta de un proveedor",
+     "d": 89
+    },
+    {
+     "t": "Si algo se atasca, y tu práctica",
+     "d": 88
+    }
+   ]
+  },
+  {
+   "t": "Jugar en Europa",
+   "c": [
+    {
+     "t": "Salir fuera y financiar un proyecto",
+     "d": 86
+    },
+    {
+     "t": "¿Rápido o país a país?",
+     "d": 89
+    },
+    {
+     "t": "InternacionalIA: del texto a los valores",
+     "d": 77
+    },
+    {
+     "t": "InternacionalIA: el número lo pones tú",
+     "d": 79
+    },
+    {
+     "t": "InternacionalIA: el diagnóstico",
+     "d": 74
+    },
+    {
+     "t": "InternacionalIA: buscarle las cosquillas",
+     "d": 83
+    },
+    {
+     "t": "InternacionalIA: ¿y si…?",
+     "d": 72
+    },
+    {
+     "t": "InternacionalIA: ¿cuánto me fío?",
+     "d": 90
+    },
+    {
+     "t": "Una memoria contesta a unos criterios",
+     "d": 89
+    },
+    {
+     "t": "GrantWriter: contar el proyecto",
+     "d": 86
+    },
+    {
+     "t": "GrantWriter: el primer borrador",
+     "d": 82
+    },
+    {
+     "t": "GrantWriter: amarillo, rojo y referencias",
+     "d": 79
+    },
+    {
+     "t": "GrantWriter: rellenar los huecos",
+     "d": 88
+    },
+    {
+     "t": "«Mejóralo» no es un encargo",
+     "d": 79
+    },
+    {
+     "t": "Autoresearch2: lo que no se toca",
+     "d": 95
+    },
+    {
+     "t": "Autoresearch2: la rúbrica sale de las bases",
+     "d": 98
+    },
+    {
+     "t": "Autoresearch2: cuántas vueltas y cuánto cuesta",
+     "d": 102
+    },
+    {
+     "t": "Autoresearch2: cuatro vueltas de verdad",
+     "d": 89
+    },
+    {
+     "t": "Lo que la redacción no arregla",
+     "d": 89
+    },
+    {
+     "t": "Antes de presentarla, y para la próxima",
+     "d": 88
+    }
+   ]
+  },
+  {
+   "t": "La cantera",
+   "c": [
+    {
+     "t": "Hoy la herramienta la haces tú",
+     "d": 83
+    },
+    {
+     "t": "Elegir bien el proceso",
+     "d": 80
+    },
+    {
+     "t": "ProcesIA: primero, un ejemplo hecho",
+     "d": 79
+    },
+    {
+     "t": "Cuéntalo como a alguien que empieza hoy",
+     "d": 80
+    },
+    {
+     "t": "Las tablas, con datos inventados",
+     "d": 76
+    },
+    {
+     "t": "ProcesIA: escribir el encargo",
+     "d": 79
+    },
+    {
+     "t": "ProcesIA: la IA propone las reglas",
+     "d": 78
+    },
+    {
+     "t": "ProcesIA: tus reglas, no las suyas",
+     "d": 73
+    },
+    {
+     "t": "El caso resuelto a mano",
+     "d": 76
+    },
+    {
+     "t": "ProcesIA: preparar el examen",
+     "d": 74
+    },
+    {
+     "t": "ProcesIA: escribir la app y examinarla",
+     "d": 73
+    },
+    {
+     "t": "Si falla, ¿quién tiene razón?",
+     "d": 86
+    },
+    {
+     "t": "Descargar la app y su ficha",
+     "d": 82
+    },
+    {
+     "t": "Tu app, funcionando",
+     "d": 76
+    },
+    {
+     "t": "Intenta romperla",
+     "d": 82
+    },
+    {
+     "t": "Arreglarla: una regla y un caso nuevos",
+     "d": 69
+    },
+    {
+     "t": "La segunda versión, a examen",
+     "d": 70
+    },
+    {
+     "t": "La segunda app, en unos minutos",
+     "d": 106
+    },
+    {
+     "t": "Tu turno: el taller",
+     "d": 80
+    },
+    {
+     "t": "De una app que funciona a una app que se usa",
+     "d": 85
+    },
+    {
+     "t": "Lo que te llevas del curso",
+     "d": 90
+    }
+   ]
+  }
+ ]
+}

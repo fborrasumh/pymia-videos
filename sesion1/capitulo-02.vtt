@@ -1,0 +1,102 @@
+WEBVTT
+
+1
+00:00:03.303 --> 00:00:07.978
+Toda la inteligencia artificial generativa empieza igual. Tú escribes un texto y el
+
+2
+00:00:08.008 --> 00:00:09.168
+modelo devuelve otro.
+
+3
+00:00:09.585 --> 00:00:14.500
+Lo que le pides, con el material que le das, se llama prompt. Lo que genera es la
+
+4
+00:00:14.530 --> 00:00:15.110
+respuesta.
+
+5
+00:00:15.520 --> 00:00:20.331
+Por ejemplo, en administración: con este listado de facturas, dime cuáles vencen
+
+6
+00:00:20.361 --> 00:00:23.538
+este mes y redacta el recordatorio para cada cliente.
+
+7
+00:00:23.949 --> 00:00:29.667
+O en compras: con esta oferta, resume precio, plazos, garantías y penalizaciones en
+
+8
+00:00:29.697 --> 00:00:30.359
+una tabla.
+
+9
+00:00:30.771 --> 00:00:35.064
+¿Y cómo lo hace? Esta es la idea más importante de hoy: el modelo predice la
+
+10
+00:00:35.094 --> 00:00:36.088
+siguiente palabra.
+
+11
+00:00:36.500 --> 00:00:41.041
+Mira la frase. «Le confirmamos que el plazo de entrega de su pedido será de…». ¿Qué
+
+12
+00:00:41.071 --> 00:00:41.702
+viene ahora?
+
+13
+00:00:42.113 --> 00:00:46.698
+El modelo calcula qué continuación es más probable. Estas cifras son inventadas,
+
+14
+00:00:46.728 --> 00:00:48.371
+para que se entienda la idea.
+
+15
+00:00:48.782 --> 00:00:51.864
+Si pulso «quince días», la frase suena perfecta.
+
+16
+00:00:52.274 --> 00:00:56.814
+Si pulso «cuarenta y ocho horas», también. Pero para tu cliente la diferencia es
+
+17
+00:00:56.844 --> 00:00:57.214
+enorme.
+
+18
+00:00:57.626 --> 00:01:02.232
+El modelo no ha mirado tu almacén, ni tu correo, ni tu programa de gestión. Ha
+
+19
+00:01:02.262 --> 00:01:06.690
+escrito algo que encaja. Por eso escribe con tanta soltura, y por eso puede
+
+20
+00:01:06.720 --> 00:01:08.829
+inventarse un plazo sin que se note.
+
+21
+00:01:09.240 --> 00:01:13.849
+Además, solemos fiarnos de quien escribe bien. Un correo con faltas nos pone en
+
+22
+00:01:13.879 --> 00:01:17.901
+guardia, y uno impecable no. Con la IA hay que cambiar esa costumbre.
+
+23
+00:01:18.312 --> 00:01:23.274
+Si le das el plazo verdadero en el material, lo más probable pasa a ser lo correcto.
+
+24
+00:01:23.304 --> 00:01:28.206
+Y si no se lo das, tiene que decirte que falta. En eso se basan las aplicaciones de
+
+25
+00:01:28.236 --> 00:01:28.860
+este curso.
+
