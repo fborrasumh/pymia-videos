@@ -1,0 +1,106 @@
+WEBVTT
+
+1
+00:00:03.305 --> 00:00:08.000
+Segundo paso: con qué se mide. La aplicación trae plantillas, y una es para
+
+2
+00:00:08.030 --> 00:00:09.324
+proyectos de empresa.
+
+3
+00:00:09.738 --> 00:00:14.655
+Si no tienes las bases, sirve. Pero las tenemos, así que uso las nuestras.
+
+4
+00:00:15.066 --> 00:00:16.964
+Subo el texto de la convocatoria.
+
+5
+00:00:17.375 --> 00:00:22.505
+Unas bases son públicas, no hay problema en enviarlas. Si son muy largas, pega solo
+
+6
+00:00:22.535 --> 00:00:24.121
+el artículo de valoración.
+
+7
+00:00:24.532 --> 00:00:25.166
+Confirmo.
+
+8
+00:00:27.675 --> 00:00:32.038
+Cinco criterios, cada uno con la frase de las bases de donde sale. La marca verde
+
+9
+00:00:32.068 --> 00:00:34.424
+quiere decir que el código la ha encontrado.
+
+10
+00:00:34.835 --> 00:00:42.025
+Ahora miro los pesos: 25, 25, 15, 20 y 15. Suman cien, y coinciden con la
+
+11
+00:00:42.055 --> 00:00:43.311
+convocatoria.
+
+12
+00:00:43.723 --> 00:00:48.391
+No te saltes esto. Si un peso está mal, la aplicación trabajará muy bien en la
+
+13
+00:00:48.421 --> 00:00:49.656
+dirección equivocada.
+
+14
+00:00:50.067 --> 00:00:54.880
+Fíjate también en las descripciones. Son lo que leerá quien puntúa, así que tienen
+
+15
+00:00:54.910 --> 00:00:59.664
+que poder comprobarse. «Que sea innovador» no sirve. «Que compare con lo que hay,
+
+16
+00:00:59.694 --> 00:01:00.549
+con datos», sí.
+
+17
+00:01:00.963 --> 00:01:06.252
+Y hay un sexto criterio, rayado, que no estaba en las bases: concisión y ausencia de
+
+18
+00:01:06.282 --> 00:01:07.708
+relleno. Pone «oculto».
+
+19
+00:01:08.121 --> 00:01:12.393
+¿Oculto para quién? Para la IA que propone los cambios. No sabe que la están
+
+20
+00:01:12.423 --> 00:01:13.356
+midiendo por ahí.
+
+21
+00:01:13.767 --> 00:01:18.573
+¿Y para qué? Para pillarla. Cuando alguien sabe cómo le puntúan, tiende a escribir
+
+22
+00:01:18.603 --> 00:01:23.172
+para la nota. Aquí, eso sería inflar el texto con palabras de la convocatoria.
+
+23
+00:01:23.582 --> 00:01:28.341
+Si la nota sube y la concisión baja, la aplicación avisa. No cuenta en la media,
+
+24
+00:01:28.371 --> 00:01:30.496
+pero ningún cambio puede empeorarla.
+
+25
+00:01:30.909 --> 00:01:35.983
+En las empresas pasa igual: si solo mides las llamadas atendidas, tendrás llamadas
+
+26
+00:01:36.013 --> 00:01:36.667
+muy cortas.
+

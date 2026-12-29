@@ -1,0 +1,90 @@
+WEBVTT
+
+1
+00:00:03.304 --> 00:00:07.481
+Tenemos un borrador. ¿Y ahora? Lo normal sería pegarlo en un chat y escribir
+
+2
+00:00:07.511 --> 00:00:08.090
+«mejóralo».
+
+3
+00:00:08.502 --> 00:00:12.878
+El resultado suena mejor. Pero ha cambiado todo a la vez, y no sabes qué se ha
+
+4
+00:00:12.908 --> 00:00:14.121
+perdido por el camino.
+
+5
+00:00:14.532 --> 00:00:19.235
+¿Sigue estando el presupuesto? ¿Ha crecido una promesa? Tendrías que comparar las
+
+6
+00:00:19.265 --> 00:00:21.864
+dos versiones frase a frase, y nadie lo hace.
+
+7
+00:00:22.275 --> 00:00:24.470
+Autoresearch2 trabaja de otra manera.
+
+8
+00:00:24.881 --> 00:00:29.879
+Propone un cambio pequeño y explica por qué. Lo mide con tus criterios. Y si no
+
+9
+00:00:29.909 --> 00:00:31.088
+mejora, lo deshace.
+
+10
+00:00:31.500 --> 00:00:36.078
+La idea viene de un proyecto de Andrej Karpathy, un investigador en inteligencia
+
+11
+00:00:36.108 --> 00:00:40.397
+artificial, que la usa para experimentar con programas. Aquí la aplicamos a
+
+12
+00:00:40.427 --> 00:00:41.031
+documentos.
+
+13
+00:00:41.443 --> 00:00:46.276
+Es como afinar una receta. Si cambias la sal, el horno y la harina el mismo día, no
+
+14
+00:00:46.306 --> 00:00:48.386
+sabrás qué ha hecho que salga mejor.
+
+15
+00:00:48.797 --> 00:00:51.892
+Para quedarse, un cambio tiene que pasar tres puertas.
+
+16
+00:00:52.304 --> 00:00:57.208
+La primera: que la nota suba, y que suba lo suficiente. Una mejora de una décima
+
+17
+00:00:57.238 --> 00:00:58.502
+puede ser casualidad.
+
+18
+00:00:58.914 --> 00:01:03.765
+La segunda: que no empeore ningún otro criterio. Si gana en mercado y pierde en plan
+
+19
+00:01:03.795 --> 00:01:04.811
+de trabajo, fuera.
+
+20
+00:01:05.222 --> 00:01:09.319
+La tercera: un juez compara las dos versiones sin saber cuál es la nueva.
+
+21
+00:01:09.730 --> 00:01:14.229
+Las tres las aplica el código, con las notas que da la IA. Y antes hay otra
+
+22
+00:01:14.259 --> 00:01:17.670
+comprobación, la de lo que no se toca. Empezamos por ahí.
+

@@ -1,0 +1,102 @@
+WEBVTT
+
+1
+00:00:03.304 --> 00:00:09.156
+Tercer paso, los ajustes. Hay muchos, y solo tienes que mirar tres. Lo demás, como
+
+2
+00:00:09.186 --> 00:00:09.586
+viene.
+
+3
+00:00:09.998 --> 00:00:15.494
+Las iteraciones, es decir, las vueltas. Vienen diez, y yo bajo a cuatro. Para una
+
+4
+00:00:15.524 --> 00:00:17.473
+primera prueba es suficiente.
+
+5
+00:00:17.883 --> 00:00:22.714
+El margen de aceptación: cuánto tiene que subir la nota para que un cambio se quede.
+
+6
+00:00:22.744 --> 00:00:27.170
+Quince centésimas. Si pones cero, se quedará con cambios que no cambian nada.
+
+7
+00:00:27.582 --> 00:00:32.567
+Y las evaluaciones por versión: tres. Cada versión se puntúa tres veces, y vale la
+
+8
+00:00:32.597 --> 00:00:33.607
+nota de en medio.
+
+9
+00:00:34.019 --> 00:00:39.048
+¿Por qué tres? Porque quien puntúa es una IA, y no siempre dice lo mismo. Lo vimos
+
+10
+00:00:39.078 --> 00:00:41.886
+con el diagnóstico: medio, y luego medio-bajo.
+
+11
+00:00:42.298 --> 00:00:46.140
+En cada vuelta propone dos cambios distintos, y sigue con el mejor.
+
+12
+00:00:46.551 --> 00:00:51.253
+Y si quieres afinar, puedes usar un modelo para proponer y otro para puntuar. Así
+
+13
+00:00:51.283 --> 00:00:54.875
+nadie corrige su propio examen. Yo hoy uso el mismo para todo.
+
+14
+00:00:55.286 --> 00:00:59.690
+La búsqueda de fuentes la dejo apagada. Sirve para que se apoye en artículos, pero
+
+15
+00:00:59.720 --> 00:01:02.448
+cada referencia nueva es otra que tendrás que leer.
+
+16
+00:01:02.858 --> 00:01:07.488
+Abajo está lo que va a gastar. Unas once llamadas por vuelta, y cuarenta y siete
+
+17
+00:01:07.518 --> 00:01:08.128
+como mucho.
+
+18
+00:01:08.541 --> 00:01:15.405
+En tokens, entre 167.000 y 280.000. Es la aplicación del curso que más consume, con
+
+19
+00:01:15.435 --> 00:01:16.319
+diferencia.
+
+20
+00:01:16.730 --> 00:01:21.644
+Con un modelo económico son céntimos. Con uno de los grandes, pueden ser unos euros.
+
+21
+00:01:21.674 --> 00:01:25.235
+Si escribes aquí los precios de tu modelo, te hace la cuenta.
+
+22
+00:01:25.646 --> 00:01:30.150
+Por eso empezamos por cuatro vueltas y con el límite de gasto puesto. ¿Te acuerdas
+
+23
+00:01:30.180 --> 00:01:32.583
+de la primera sesión? Es para días como hoy.
+
+24
+00:01:32.996 --> 00:01:38.001
+Y un consejo: no la lances con veinte vueltas para irte a comer. Lanza cuatro, mira
+
+25
+00:01:38.031 --> 00:01:40.914
+qué ha hecho, y decide si merece la pena seguir.
+
