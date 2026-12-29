@@ -1,0 +1,86 @@
+WEBVTT
+
+1
+00:00:03.310 --> 00:00:08.446
+Segundo trabajo: encontrar las cosas. En toda empresa hay preguntas que se repiten.
+
+2
+00:00:08.858 --> 00:00:13.532
+¿Cuánta garantía tiene esto? ¿Desde qué importe son gratis los portes? ¿Quién lleva
+
+3
+00:00:13.562 --> 00:00:14.495
+las devoluciones?
+
+4
+00:00:14.907 --> 00:00:19.606
+La respuesta está escrita, pero repartida en cuatro documentos y en la cabeza de una
+
+5
+00:00:19.636 --> 00:00:22.196
+persona. Y esa persona hoy está de vacaciones.
+
+6
+00:00:22.608 --> 00:00:27.452
+LibretIA reúne esos documentos en un cuaderno, y contesta con lo que dicen ellos.
+
+7
+00:00:27.482 --> 00:00:31.244
+Con lo que dicen ellos, y no con lo que la IA sabe de internet.
+
+8
+00:00:31.657 --> 00:00:36.908
+¿Qué documentos subo? Los que tu equipo consulta: condiciones de venta, tarifa,
+
+9
+00:00:36.938 --> 00:00:39.047
+procedimientos, plan de acogida.
+
+10
+00:00:39.458 --> 00:00:43.626
+¿Y cuáles no? Nóminas, contratos con nombres ni fichas de clientes.
+
+11
+00:00:44.038 --> 00:00:48.691
+Con tres o cinco basta para empezar. Más documentos no dan mejores respuestas si la
+
+12
+00:00:48.721 --> 00:00:49.989
+mitad están anticuados.
+
+13
+00:00:50.402 --> 00:00:55.208
+Los archivos se leen en tu navegador. Cuando preguntas, solo salen la pregunta y los
+
+14
+00:00:55.238 --> 00:00:56.762
+fragmentos que hacen falta.
+
+15
+00:00:57.174 --> 00:01:02.428
+Un PDF escaneado no sirve, porque es una foto. Y una hoja de Excel hay que guardarla
+
+16
+00:01:02.458 --> 00:01:03.372
+antes como CSV.
+
+17
+00:01:03.784 --> 00:01:09.159
+Y lo que más confunde al principio: LibretIA busca por palabras, no por sentido.
+
+18
+00:01:09.572 --> 00:01:13.790
+Si tu documento dice «portes» y tú preguntas por «gastos de envío», puede que no lo
+
+19
+00:01:13.820 --> 00:01:14.302
+encuentre.
+
+20
+00:01:14.713 --> 00:01:18.933
+Si una respuesta sale pobre, cambia las palabras antes de cambiar el modelo.
+
+21
+00:01:19.345 --> 00:01:22.166
+Vamos a verlo con los documentos de Riegos Vega Baja.
+
